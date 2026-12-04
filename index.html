@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mech Multiverse</title>
+    <script type="module" crossorigin src="./assets/main-C62wyJRk.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/RoomEnvironment-8lid_Ih9.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-5ttBYtwx.css">
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="loading">Loading…</div>
+
+    <div id="title" hidden>
+      <h1>MECH MULTIVERSE</h1>
+      <p class="tagline">Giant mechs from many worlds. One city.</p>
+      <button type="button" id="title-start">START</button>
+      <p class="small">Press Enter or click START</p>
+      <label class="volume">Volume <input type="range" id="title-volume" min="0" max="100" step="5" /></label>
+      <label class="volume">Music <input type="range" id="title-music" min="0" max="100" step="5" /></label>
+    </div>
+
+    <div id="select" hidden>
+      <h1>MECH MULTIVERSE</h1>
+      <div id="setup"></div>
+      <p id="select-title">Choose your mech</p>
+      <div id="roster"></div>
+      <p class="small" id="select-hint"></p>
+    </div>
+
+    <div id="hud">
+      <div id="fade"></div>
+      <div id="top">
+        <div class="block">
+          <div class="row">
+            <span class="name" id="enemy-name">HOUND</span>
+            <span class="dist" id="enemy-dist"></span>
+          </div>
+          <div class="bar enemy"><i id="enemy-hp"></i></div>
+        </div>
+        <div id="timer">120</div>
+        <div id="score"><span id="score-round">ROUND 1</span><b id="score-wins">0 - 0</b></div>
+      </div>
+
+      <div id="teams" hidden>
+        <div class="team-list" id="team-allies"></div>
+        <div class="team-list" id="team-enemies"></div>
+      </div>
+
+      <div id="markers"></div>
+      <div id="reticle" hidden><b></b><b></b><b></b><b></b></div>
+      <div id="arrow" hidden></div>
+      <div id="numbers"></div>
+
+      <div id="banner"></div>
+      <div id="banner-sub"></div>
+      <div id="status"></div>
+      <div id="pause-panel">
+        <label class="volume">Volume <input type="range" id="pause-volume" min="0" max="100" step="5" /></label>
+        <label class="volume">Music <input type="range" id="pause-music" min="0" max="100" step="5" /></label>
+        <div class="buttons">
+          <button type="button" id="pause-resume">Resume</button>
+          <button type="button" id="pause-quit">Quit to title</button>
+        </div>
+      </div>
+      <div id="slots"></div>
+
+      <div id="bottom">
+        <div class="block">
+          <div class="row">
+            <span class="name" id="player-name">HOUND</span>
+            <span class="dist" id="hp-text"></span>
+          </div>
+          <div class="bar"><i id="hp"></i></div>
+          <div class="bar thin"><i id="boost"></i></div>
+        </div>
+      </div>
+
+      <div id="help">
+        <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</div>
+        <button type="button" data-action="sprint"><kbd>Shift</kbd> Run</button>
+        <button type="button" data-action="jump"><kbd>Space</kbd> Jump</button>
+        <div><kbd>LMB</kbd> <span id="lmb-name">Punch</span></div>
+        <div><kbd>RMB</kbd> <span id="rmb-name">Gatling</span></div>
+        <div><kbd>Tab</kbd> / wheel / arrows Switch target</div>
+        <button type="button" data-action="pause"><kbd>Esc</kbd> Pause</button>
+      </div>
+    </div>
+  </body>
+</html>
